@@ -1717,18 +1717,6 @@ body.lyd-pa .lyd-knapp .lyd-fra { display: inline-flex; }
   transition-delay: 0s;
 }
 
-/* Etiketten står der den står på alle kortene, men her havner den oppå
-   solsikkebladene, og mørk tekst på mørkegrønt forsvinner. En lys flate
-   under gjør den lesbar uten å flytte den — og den svarer til boblen i
-   motsatt hjørne. */
-.card--om .card-label {
-  left: 1rem;
-  bottom: 0.9rem;
-  padding: 0.2rem 0.62rem 0.24rem;
-  border-radius: 99px;
-  background: rgba(255,255,255,0.84);
-}
-
 /* Kortet åpner om-siden direkte. Når figuren flyr derfra, er det den som
    bærer bildet videre, og kortet må være borte i samme frame — står det
    igjen og toner ut, ser man to figurer. Om-siden må av samme grunn være
@@ -2921,7 +2909,7 @@ html.port:not(.apnet) .deck-intro > .panel > .card { animation-play-state: pause
   }
 
   /* To knapper i stedet for fire. Da får overskriften igjen halve skjermen,
-     og «Innsikt, innhold og analyse.» står på én linje. Luften til
+     og «Med bakgrunn fra film og lyd.» står på én linje. Luften til
      høyre er knappenes plass, siden de ikke lenger dytter selv. */
   /* Tre knapper skal få stå i fred: 3 × 40 px pluss to mellomrom på
      0,45 rem, og litt luft. Widgetene ligger absolutt plassert i
