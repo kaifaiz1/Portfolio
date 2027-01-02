@@ -173,7 +173,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   line-height: 1.3;
 }
 
-/* Status under undertittelen: en grønn prikk og tre ord. Prikken står
+/* Status under undertittelen: en grønn prikk og en kort linje. Prikken står
    i ro med vilje — kortene og opptakene beveger seg nok. */
 .ledig {
   display: flex;
