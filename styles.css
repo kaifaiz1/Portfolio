@@ -173,6 +173,34 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   line-height: 1.3;
 }
 
+/* Status under undertittelen: en grønn prikk og tre ord. Prikken står
+   i ro med vilje — kortene og opptakene beveger seg nok. */
+.ledig {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: clamp(0.84rem, 1.15vw, 0.94rem);
+  color: var(--grey);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.ledig::before {
+  content: "";
+  flex: none;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: #3fa46a;
+}
+
+.ledig-maske {
+  margin-top: 0.5rem;
+  transition: opacity 0.55s var(--ease), transform 0.55s var(--ease);
+}
+
+.mode-expanded .ledig-maske,
+.mode-text .ledig-maske,
 .mode-expanded .brand,
 .mode-text .brand {
   opacity: 0;
@@ -2314,6 +2342,13 @@ body.lyd-pa .lyd-knapp .lyd-fra { display: inline-flex; }
   border-top: 1px solid var(--line);
 }
 
+/* Her er det beskjeden knappene svarer på, så den får blekkfargen. */
+.about-slutt .ledig {
+  margin-bottom: 1.1rem;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
 .about-slutt-knapper {
   display: flex;
   flex-wrap: wrap;   /* tre navn får ikke alltid plass på én linje på 360 px */
@@ -2909,7 +2944,7 @@ html.port:not(.apnet) .deck-intro > .panel > .card { animation-play-state: pause
   }
 
   /* To knapper i stedet for fire. Da får overskriften igjen halve skjermen,
-     og «Med bakgrunn fra film og lyd.» står på én linje. Luften til
+     og «Innsikt, strategi og innhold.» står på én linje. Luften til
      høyre er knappenes plass, siden de ikke lenger dytter selv. */
   /* Tre knapper skal få stå i fred: 3 × 40 px pluss to mellomrom på
      0,45 rem, og litt luft. Widgetene ligger absolutt plassert i
@@ -2923,6 +2958,9 @@ html.port:not(.apnet) .deck-intro > .panel > .card { animation-play-state: pause
      telefonene. Med tre knapper i hjørnet er det ikke plass til 0,92
      rem på 360 px, så den krymper med skjermen i stedet for å brekke. */
   .brand-role { font-size: clamp(0.78rem, 3.4vw, 0.92rem); }
+  /* Alltid et hakk under undertittelen, også når den krymper. */
+  .ledig { font-size: clamp(0.74rem, 3.15vw, 0.85rem); }
+  .ledig-maske { margin-top: 0.35rem; }
 
   .widget {
     width: 40px;

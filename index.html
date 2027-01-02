@@ -78,8 +78,13 @@
       <div class="nav-left">
         <div class="brand" role="button" tabindex="0" aria-label="Til forsiden">
           <div class="line-mask"><h1 class="logo intro-line" style="--d:.1s">Digital markedsfører</h1></div>
-          <div class="line-mask"><h2 class="brand-role intro-line" style="--d:.22s">Med bakgrunn fra film og lyd.</h2></div>
+          <div class="line-mask"><h2 class="brand-role intro-line" style="--d:.22s">Innsikt, strategi og innhold.</h2></div>
         </div>
+
+        <!-- Utenfor .brand, som er en knapp med egen aria-label: der inne
+             ville skjermlesere aldri lest linjen. Samme beskjed står
+             nederst på Om meg — fjern begge når den ikke gjelder mer. -->
+        <div class="line-mask ledig-maske"><p class="ledig intro-line" style="--d:.34s">Åpen for jobb</p></div>
 
         <!-- Overskriftene slås opp på plass i rekka, ikke på data-i, så
              det må stå én for hvert kort — også for Om meg, som aldri
@@ -906,6 +911,7 @@
                på om-siden. -->
           <footer class="about-slutt">
             <p class="text-kicker">Kontakt</p>
+            <p class="ledig">Åpen for jobb</p>
             <div class="about-slutt-knapper">
               <a class="widget cv-lenke" href="assets/cv/KaiFaiz_CV.pdf" target="_blank" rel="noopener" aria-label="CV (PDF) — åpnes i ny fane">
                 <img class="widget-ansikt" src="assets/favicon/ansikt-96.png" alt="" width="24" height="24">
